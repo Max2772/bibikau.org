@@ -1,52 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>bibikau.org — Python Backend Developer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Syne:wght@800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Max Bibikau — Python Backend Developer</title>
+  <meta name="description" content="Max Bibikau — Python Backend Developer based in Minsk. Backend APIs, Telegram bots and market-data pipelines.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<div class="top">
-  <span>bibikau.org</span>
-  <span>v0.0.1</span>
-</div>
-
-<div class="card">
-  <div class="bar">
-    <div class="dot r"></div>
-    <div class="dot y"></div>
-    <div class="dot g"></div>
-    <div class="bar-title">~/bibikau — zsh</div>
-  </div>
-  <div class="body">
-    <div class="prompt"><span>›</span> whoami</div>
-
-    <h1>Python<br><em>Backend</em><br>Developer.</h1>
-
-    <div class="badge">
-      <div class="dot-live"></div>
-      Under Construction
+  <header class="nav">
+    <div class="nav__inner">
+      <div class="nav__brand"><span class="accent">~/</span><span>max.bibikau</span></div>
+      <nav class="nav__links">
+        <a href="#projects">projects</a>
+        <a href="#contact">contact</a>
+        <a class="nav__gh" href="https://github.com/Max2772" target="_blank" rel="noopener">github</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="typing"><span id="typed"></span><span class="cursor"></span></div>
+  <main class="wrap">
 
-    <hr>
+    <section class="hero">
+      <div class="window">
+        <div class="window__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="window__title">max@bibikau: ~</span>
+        </div>
+        <div class="window__body">
+          <div class="prompt"><span class="accent">max@bibikau</span>:<span class="blue">~</span>$ whoami</div>
+          <h1 class="hero__name">Max Bibikau</h1>
+          <div class="hero__role">Python Backend Developer</div>
 
-    <div class="footer">
-      <span>Minsk &nbsp;·&nbsp; 2026</span>
-      <div class="links">
-        <a href="https://github.com/Max2772" target="_blank">GitHub</a>
-        <a href="mailto:max@bibikau.org">Email</a>
-        <a href="https://www.linkedin.com/in/maxbibikau/" target="_blank">LinkedIn</a>
+          <div class="spacer-20"></div>
+
+          <div class="prompt"><span class="accent">max@bibikau</span>:<span class="blue">~</span>$ echo $FOCUS</div>
+          <div class="hero__focus">Backend APIs, Telegram bots &amp; market-data pipelines.<span class="cursor"></span></div>
+        </div>
       </div>
-    </div>
-  </div>
-</div>
+    </section>
 
-<link rel="stylesheet" href="style.css">
-<script src="main.js"></script>
+    <section class="block">
+      <div class="cmd"><span class="accent">$</span> ls ~/stack</div>
+      <ul class="chips" id="skills"></ul>
+    </section>
+
+    <section id="projects" class="block block--projects">
+      <div class="cmd"><span class="accent">$</span> ls ~/projects</div>
+      <h2 class="block__title">Selected work</h2>
+      <div class="grid" id="projects-grid"></div>
+    </section>
+
+    <section id="contact" class="block">
+      <div class="cmd"><span class="accent">$</span> cat contact.txt</div>
+      <div class="contact" id="contact-list"></div>
+    </section>
+
+    <footer class="footer">
+      <span><span class="accent">max@bibikau</span>:<span class="blue">~</span>$ exit<span class="cursor cursor--dim"></span></span>
+      <span>© 2026 Max Bibikau · Minsk, Belarus</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
