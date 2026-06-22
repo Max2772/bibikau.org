@@ -5,7 +5,7 @@ const skills = [
 
 const projects = [
   {
-    title: 'YieldVisor', kind: 'WEB APP', tech: 'Django · PostgreSQL · PostgreSQL',
+    title: 'YieldVisor', kind: 'WEB APP', tech: 'Django · PostgreSQL · Nginx',
     desc: 'Investment platform for building and tracking a portfolio across stocks, crypto and Steam assets in one dashboard.',
     links: [
       { label: 'yieldvisor.bibikau.org', href: 'https://yieldvisor.bibikau.org' },
